@@ -22,7 +22,7 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 `#define cnbstrcmp(bp, p, str) BSTRCMPI(bp, p - strlen(str), str)`
 
-所以把strncmp(str1, str2, n)替换为cnstrcmp(str1, str2)
+所以**把strncmp(str1, str2, n)替换为cnstrcmp(str1, str2)**
 
 # 游戏理解
 ### 职业神器

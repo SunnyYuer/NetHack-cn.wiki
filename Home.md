@@ -9,6 +9,21 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 所以**在处理中文字符串时，要去掉an()，an(str)改为str**
 
+### strncmp(str1, str2, n)
+通用函数，把 str1 和 str2 进行比较，最多比较前 n 个字节
+
+在处理中文时，中文在不同编码下的字节不一样，不能使用这个函数
+
+我在config.h中定义了3种标识符
+
+`#define cnstrcmpi(bp, str, l) strncmpi(bp, str, l = strlen(str))`
+
+`#define cnstrcmp(bp, str) strncmp(bp, str, strlen(str))`
+
+`#define cnbstrcmp(bp, p, str) BSTRCMPI(bp, p - strlen(str), str)`
+
+所以把strncmp(str1, str2, n)替换为cnstrcmp(str1, str2)
+
 # 游戏理解
 ### 职业神器
 在NetHack/dat文件夹下的一些des文件中，每个职业都有各自的des文件

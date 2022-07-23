@@ -24,6 +24,14 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 所以**把strncmp(str1, str2, n)替换为cnstrcmp(str1, str2)**
 
+### strncmpi(str1, str2, l = n)
+
+**把strncmpi(str1, str2, l = n)替换为cnstrcmpi(str1, str2, l)**
+
+### BSTRCMPI(str1, p - n, str2)
+
+**把BSTRCMPI(str1, p - n, str2)替换为cnbstrcmp(str1, p, str2)**
+
 # 游戏理解
 ### 职业神器
 在NetHack/dat文件夹下的一些des文件中，每个职业都有各自的des文件

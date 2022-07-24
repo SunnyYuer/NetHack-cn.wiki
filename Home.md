@@ -50,6 +50,12 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 **把BSTRCMPI(str1, p - n, str2)替换为cnbstrcmp(str1, p, str2)**
 ***
+### strsubst(str1, str2, str3)
+
+例，str1="123456789",str2="456",str3="a"
+
+结果str1="123a789"
+***
 # 游戏理解
 ### 游戏开始的地方
 allmain.c/moveloop()，游戏启动！

@@ -9,6 +9,18 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 所以**在处理中文字符串时，要去掉an()，an(str)改为str**
 
+### _otense(otmp, verb)_
+位置objnam.c
+
+### _vtense(subj, verb)_
+位置objnam.c
+
+判断物品subj为单数还是复数，最后决定动词verb是否要加"s"或者"es"，结果返回动词
+
+中文下，verb都会处理为加"s"，我直接修改了函数
+
+`Strcasecpy(bspot + 1, "s");`改为`Strcasecpy(bspot + 1, "");`
+
 ### _strncmp(str1, str2, n)_
 通用函数，把 str1 和 str2 进行比较，最多比较前 n 个字节
 

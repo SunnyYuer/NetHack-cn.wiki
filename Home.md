@@ -21,6 +21,8 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 `Strcasecpy(bspot + 1, "s");`改为`Strcasecpy(bspot + 1, "");`
 
+**汉化时无需额外处理**
+
 ### _strncmp(str1, str2, n)_
 通用函数，把 str1 和 str2 进行比较，最多比较前 n 个字节
 

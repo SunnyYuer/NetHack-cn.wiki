@@ -51,6 +51,9 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 **把BSTRCMPI(str1, p - n, str2)替换为cnbstrcmp(str1, p, str2)**
 ***
 # 游戏理解
+### 游戏开始的地方
+allmain.c/moveloop()，游戏启动！
+
 ### _职业神器_
 在NetHack/dat文件夹下的一些des文件中，每个职业都有各自的des文件
 

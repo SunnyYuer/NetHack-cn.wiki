@@ -11,11 +11,14 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 ***
 ### otense(otmp, verb)
 位置objnam.c
+
+先判断物品otmp的数量是否是复数，不是复数，就调用vtense()，否则直接返回动词
+**汉化时无需处理**
 ***
-### _vtense(subj, verb)_
+### vtense(subj, verb)
 位置objnam.c
 
-判断物品subj为单数还是复数，最后决定动词verb是否要加"s"或者"es"，结果返回动词
+判断物品subj本身为单数还是复数，最后决定动词verb是否要加"s"或者"es"，结果返回动词
 
 中文下，verb都会处理为加"s"，我直接修改了函数
 
@@ -23,7 +26,7 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 **汉化时无需额外处理**
 ***
-### _strncmp(str1, str2, n)_
+### strncmp(str1, str2, n)
 通用函数，把 str1 和 str2 进行比较，最多比较前 n 个字节
 
 在处理中文时，中文在不同编码下的字节不一样，不能使用这个函数
@@ -38,11 +41,11 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 所以**把strncmp(str1, str2, n)替换为cnstrcmp(str1, str2)**
 ***
-### _strncmpi(str1, str2, l = n)_
+### strncmpi(str1, str2, l = n)
 
 **把strncmpi(str1, str2, l = n)替换为cnstrcmpi(str1, str2, l)**
 ***
-### _BSTRCMPI(str1, p - n, str2)_
+### BSTRCMPI(str1, p - n, str2)
 
 **把BSTRCMPI(str1, p - n, str2)替换为cnbstrcmp(str1, p, str2)**
 ***

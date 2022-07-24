@@ -1,6 +1,6 @@
 # 汉化过程中需注意的
 ## 函数
-### _an()_
+### an()
 位置：objnam.c
 
 调用过程：an() -> just_an()
@@ -8,10 +8,10 @@
 just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 所以**在处理中文字符串时，要去掉an()，an(str)改为str**
-
-### _otense(otmp, verb)_
+***
+### otense(otmp, verb)
 位置objnam.c
-
+***
 ### _vtense(subj, verb)_
 位置objnam.c
 
@@ -22,7 +22,7 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 `Strcasecpy(bspot + 1, "s");`改为`Strcasecpy(bspot + 1, "");`
 
 **汉化时无需额外处理**
-
+***
 ### _strncmp(str1, str2, n)_
 通用函数，把 str1 和 str2 进行比较，最多比较前 n 个字节
 
@@ -37,15 +37,15 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 `#define cnbstrcmp(bp, p, str) BSTRCMPI(bp, p - strlen(str), str)`
 
 所以**把strncmp(str1, str2, n)替换为cnstrcmp(str1, str2)**
-
+***
 ### _strncmpi(str1, str2, l = n)_
 
 **把strncmpi(str1, str2, l = n)替换为cnstrcmpi(str1, str2, l)**
-
+***
 ### _BSTRCMPI(str1, p - n, str2)_
 
 **把BSTRCMPI(str1, p - n, str2)替换为cnbstrcmp(str1, p, str2)**
-
+***
 # 游戏理解
 ### _职业神器_
 在NetHack/dat文件夹下的一些des文件中，每个职业都有各自的des文件

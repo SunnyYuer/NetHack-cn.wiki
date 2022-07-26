@@ -61,14 +61,25 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 判断是否在字符串前面加"the "，我作了修改
 
-`Strcpy(buf, "the ");`改为Strcpy(buf, "");
+`Strcpy(buf, "the ");`改为`Strcpy(buf, "");`
+
+**汉化时无需额外处理**
+***
+### The()
+位置objnam.c
+
+调用了the()，并将t大写为T
 
 **汉化时无需额外处理**
 ***
 ### Tobjnam(otmp, verb)
 位置objnam.c
 
+会调用The()，最后加上动词verb，我作了修改
 
+`Strcat(bp, " ");`改为`Strcat(bp, "");`
+
+**汉化时无需额外处理**
 ***
 # 游戏理解
 ### 游戏开始的地方

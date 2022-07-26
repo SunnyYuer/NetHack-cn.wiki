@@ -56,6 +56,20 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 结果str1="123a789456"
 ***
+### the()
+位置objnam.c
+
+判断是否在字符串前面加"the "，我作了修改
+
+`Strcpy(buf, "the ");`改为Strcpy(buf, "");
+
+**汉化时无需额外处理**
+***
+### Tobjnam(otmp, verb)
+位置objnam.c
+
+
+***
 # 游戏理解
 ### 游戏开始的地方
 allmain.c/moveloop()，游戏启动！

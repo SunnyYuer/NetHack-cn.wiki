@@ -14,7 +14,7 @@
 
 `simpleoname = an(simpleoname);`改为`simpleoname = simpleoname;`
 
-**汉化时无需处理**
+**汉化时无需额外处理**
 ***
 ### otense(otmp, verb)
 位置objnam.c

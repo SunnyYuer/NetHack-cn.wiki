@@ -9,6 +9,15 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 所以**在处理中文字符串时，要去掉an()，an(str)改为str**
 ***
+### ansimpleoname(obj)
+位置：objnam.c
+
+判断物品obj的数量是否是单数，是就会调用an(simpleoname)，我作了修改
+
+`simpleoname = an(simpleoname);`改为`simpleoname = simpleoname;`
+
+**汉化时无需处理**
+***
 ### otense(otmp, verb)
 位置objnam.c
 
@@ -21,7 +30,7 @@ just_an()处理后，一般会给字符串前面加上"a "或者"an "
 
 判断物品subj本身为单数还是复数，最后决定动词verb是否要加"s"或者"es"，结果返回动词
 
-中文下，verb都会处理为加"s"，我直接修改了函数
+中文下，verb都会处理为加"s"，我作了修改
 
 `Strcasecpy(bspot + 1, "s");`改为`Strcasecpy(bspot + 1, "");`
 

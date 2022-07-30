@@ -91,6 +91,9 @@
 ## 修改添加代码的函数
 ### formatkiller()
 位置topten.c
+
+在decl.h中定义了`#define DIE_OF 3`，用于在死亡信息前加"死于"
+***
 # 游戏理解
 ### 游戏开始的地方
 allmain.c/moveloop()，游戏启动！

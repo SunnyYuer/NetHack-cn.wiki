@@ -19,7 +19,7 @@
 ### aobjnam(otmp, verb)
 位置：objnam.c
 
-调用了cxname(otmp)，有数量的在前面加上数量，最后加上动词
+调用了cxname(otmp)，有数量的在前面加上数量，最后加上动词verb
 
 我作了修改，`Strcat(bp, " ");`改为`Strcat(bp, "");`
 
@@ -29,6 +29,20 @@
 位置：objnam.c
 
 返回"某某怪尸体"或者"某物品"
+***
+### yobjnam(obj, verb)
+位置：objnam.c
+
+调用了aobjnam(obj, verb)，如果是你携带的物品或神器，会在字符串前面加"你的"
+***
+### Tobjnam(otmp, verb)
+位置objnam.c
+
+会调用The()，最后加上动词verb，我作了修改
+
+`Strcat(bp, " ");`改为`Strcat(bp, "");`
+
+**汉化时无需额外处理**
 ***
 ### otense(otmp, verb)
 位置objnam.c
@@ -100,15 +114,6 @@
 位置objnam.c
 
 调用了the()，并将t大写为T
-
-**汉化时无需额外处理**
-***
-### Tobjnam(otmp, verb)
-位置objnam.c
-
-会调用The()，最后加上动词verb，我作了修改
-
-`Strcat(bp, " ");`改为`Strcat(bp, "");`
 
 **汉化时无需额外处理**
 ***

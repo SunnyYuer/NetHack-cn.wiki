@@ -24,7 +24,7 @@
 ### simpleonames(obj)
 位置：objnam.c
 
-获取简化的obj的名字，
+获取简化的obj的名字，然后调用makeplural()
 ***
 ### ansimpleoname(obj)
 位置：objnam.c

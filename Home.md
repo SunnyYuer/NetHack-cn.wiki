@@ -33,7 +33,12 @@
 ### yobjnam(obj, verb)
 位置：objnam.c
 
-调用了aobjnam(obj, verb)，如果是你携带的物品或神器，会在字符串前面加"你的"
+调用了aobjnam(obj, verb)，如果是你携带的物品或任务神器，会在字符串前面加"你的"
+***
+### Yobjnam2(obj, verb)
+位置：objnam.c
+
+调用了yobjnam(obj, verb)，然后首字母大写
 ***
 ### Tobjnam(otmp, verb)
 位置objnam.c

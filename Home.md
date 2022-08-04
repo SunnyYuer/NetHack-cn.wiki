@@ -29,7 +29,7 @@
 ### ansimpleoname(obj)
 位置：objnam.c
 
-判断物品obj的数量是否是单数，是就会调用an(simpleoname)，我作了修改
+调用了simpleonames(obj)，判断物品obj的数量是否是单数，是就会调用an(simpleoname)，我作了修改
 
 `simpleoname = an(simpleoname);`改为`simpleoname = simpleoname;`
 

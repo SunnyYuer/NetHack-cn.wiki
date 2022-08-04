@@ -54,6 +54,17 @@
 
 **汉化时无需额外处理**
 ***
+### makeplural(str)
+位置objnam.c
+
+把字符串变成复数形式
+
+我做了修改`Strcpy(spot + 1, "'s");`改为`Strcpy(spot + 1, "");`
+
+`Strcasecpy(spot + 1, "s");`改为`Strcasecpy(spot + 1, "");`
+
+**汉化时无需额外处理**
+***
 ### otense(otmp, verb)
 位置objnam.c
 

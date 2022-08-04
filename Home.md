@@ -16,6 +16,20 @@
 
 **汉化时无需额外处理**
 ***
+### aobjnam(otmp, verb)
+位置：objnam.c
+
+调用了cxname(otmp)，有数量的在前面加上数量，最后加上动词
+
+我作了修改，`Strcat(bp, " ");`改为`Strcat(bp, "");`
+
+**汉化时无需额外处理**
+***
+### cxname(obj)
+位置：objnam.c
+
+返回"某某怪尸体"或者"某物品"
+***
 ### otense(otmp, verb)
 位置objnam.c
 
@@ -63,6 +77,9 @@
 ### BSTRCMPI(str1, p - n, str2)
 
 **把BSTRCMPI(str1, p - n, str2)替换为cnbstrcmp(str1, p, str2)**
+***
+### strprepend(s, pref)
+返回pref+s的字符串
 ***
 ### strsubst(str1, str2, str3)
 

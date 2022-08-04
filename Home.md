@@ -7,15 +7,6 @@
 
 所以**在处理中文字符串时，要去掉an()，an(str)改为str**
 ***
-### ansimpleoname(obj)
-位置：objnam.c
-
-判断物品obj的数量是否是单数，是就会调用an(simpleoname)，我作了修改
-
-`simpleoname = an(simpleoname);`改为`simpleoname = simpleoname;`
-
-**汉化时无需额外处理**
-***
 ### aobjnam(otmp, verb)
 位置：objnam.c
 
@@ -29,6 +20,20 @@
 位置：objnam.c
 
 返回"某某怪尸体"或者"某物品"
+***
+### simpleonames(obj)
+位置：objnam.c
+
+获取简化的obj的名字，
+***
+### ansimpleoname(obj)
+位置：objnam.c
+
+判断物品obj的数量是否是单数，是就会调用an(simpleoname)，我作了修改
+
+`simpleoname = an(simpleoname);`改为`simpleoname = simpleoname;`
+
+**汉化时无需额外处理**
 ***
 ### yobjnam(obj, verb)
 位置：objnam.c

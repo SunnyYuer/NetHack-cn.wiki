@@ -113,10 +113,27 @@
 
 **把BSTRCMPI(str1, p - n, str2)替换为cnbstrcmp(str1, p, str2)**
 ***
+### s_suffix(str)
+位置hacklib.c
+
+一般给字符串str后面加上"'s"，我作了修改
+
+`Strcat(buf, "'");`改为`Strcat(buf, "的");`
+
+`Strcat(buf, "'s");`改为`Strcat(buf, "的");`
+***
+### str_end_is(str, chkstr)
+位置hacklib.c
+
+判断字符串str是否以chkstr结尾
+***
 ### strprepend(s, pref)
+位置objnam.c
+
 返回pref+s的字符串
 ***
 ### strsubst(str1, str2, str3)
+位置hacklib.c
 
 例，str1="123456789456",str2="456",str3="a"
 

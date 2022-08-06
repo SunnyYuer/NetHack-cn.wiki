@@ -121,6 +121,8 @@
 `Strcat(buf, "'");`改为`Strcat(buf, "的");`
 
 `Strcat(buf, "'s");`改为`Strcat(buf, "的");`
+
+**汉化时无需额外处理**
 ***
 ### str_end_is(str, chkstr)
 位置hacklib.c

@@ -54,6 +54,15 @@
 
 **汉化时无需额外处理**
 ***
+### ing_suffix(str)
+位置hacklib.c
+
+会给字符串str加上"ing"，我作了修改
+
+`Strcat(buf, "ing");`改为`Strcat(buf, "");`
+
+**汉化时无需额外处理**
+***
 ### makeplural(str)
 位置objnam.c
 

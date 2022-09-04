@@ -88,6 +88,8 @@
 
 中文下，verb都会处理为加"s"，我作了修改
 
+`Strcasecpy(bspot + 1, "es");`改为Strcasecpy(bspot + 1, "");
+
 `Strcasecpy(bspot + 1, "s");`改为`Strcasecpy(bspot + 1, "");`
 
 **汉化时无需额外处理**

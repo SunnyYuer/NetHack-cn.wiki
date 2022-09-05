@@ -88,11 +88,9 @@
 
 中文下，verb都会处理为加"s"，我作了修改
 
-`Strcasecpy(bspot + 1, "es");`改为`Strcasecpy(bspot + 1, "");`
-
 `Strcasecpy(bspot + 1, "s");`改为`Strcasecpy(bspot + 1, "");`
 
-**汉化时无需额外处理**
+**汉化时无需额外处理，注意verb不能为空**
 ***
 ### plur(x)
 位置hack.h
